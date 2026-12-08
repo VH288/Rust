@@ -1,0 +1,24 @@
+[workspace]
+members = [
+    "section-01-fundamentals/unit-01-setup-cargo",
+    "section-01-fundamentals/unit-02-types-control-flow",
+    "section-01-fundamentals/unit-03-ownership-borrowing",
+    "section-01-fundamentals/unit-04-structs-enums-methods",
+    "section-01-fundamentals/unit-05-collections-strings",
+    "section-01-fundamentals/unit-06-errors-file-io",
+    "section-02-maintainable-rust/unit-07-modules-crates",
+    "section-02-maintainable-rust/unit-08-tests-documentation",
+    "section-02-maintainable-rust/unit-09-generics-traits",
+    "section-02-maintainable-rust/unit-10-lifetimes",
+    "section-02-maintainable-rust/unit-11-closures-iterators",
+    "section-02-maintainable-rust/unit-12-smart-pointers",
+    "section-03-production-rust/unit-13-threads-synchronization",
+    "section-03-production-rust/unit-14-async-rust",
+    "section-03-production-rust/unit-15-config-observability",
+    "section-03-production-rust/unit-16-performance-api-design",
+    "section-04-specialization/unit-17-macros",
+    "section-04-specialization/unit-18-unsafe-ffi",
+    "section-04-specialization/unit-19-specialization",
+    "section-04-specialization/unit-20-maintenance-contribution",
+]
+resolver = "3"

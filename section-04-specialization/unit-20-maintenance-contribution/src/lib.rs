@@ -1,0 +1,11 @@
+use std::ops::Range;
+
+/// Returns a half-open page range within `0..len`.
+///
+/// An offset at or beyond `len` returns `len..len`. A zero limit returns
+/// an empty range at the clamped offset.
+pub fn page_range(len: usize, offset: usize, limit: usize) -> Range<usize> {
+    let start = offset.min(len);
+    let end = start.saturating_add(limit).min(len);
+    start..end
+}
