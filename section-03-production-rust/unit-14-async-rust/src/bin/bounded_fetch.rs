@@ -67,7 +67,10 @@ async fn main() -> Result<ExitCode, Box<dyn Error>> {
     let listener = TcpListener::bind("127.0.0.1:0").await?;
     let address = listener.local_addr()?;
     let app = Router::new()
-        .route("/fast/{id}", get(|Path(id): Path<String>| async move { id }))
+        .route(
+            "/fast/{id}",
+            get(|Path(id): Path<String>| async move { id }),
+        )
         .route("/stall", get(pending::<()>));
     let server = tokio::spawn(async move { axum::serve(listener, app).await });
 

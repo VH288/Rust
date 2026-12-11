@@ -14,10 +14,7 @@ fn allocating_total(lines: &[&str]) -> usize {
 }
 
 fn borrowed_total(lines: &[&str]) -> usize {
-    lines
-        .iter()
-        .map(|line| black_box(line.trim()).len())
-        .sum()
+    lines.iter().map(|line| black_box(line.trim()).len()).sum()
 }
 
 fn measure(lines: &[&str], count_bytes: impl Fn(&[&str]) -> usize) -> (usize, Duration) {
